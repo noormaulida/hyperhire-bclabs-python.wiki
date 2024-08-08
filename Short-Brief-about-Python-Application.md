@@ -1,10 +1,13 @@
+#### A. Features 
 This python program can load LLM model from both Llama2 and Mistral. It contains two main features:
 - Main program, user can choose what LLM model between Llama2 & Mistral, then send query/question and get answer from selected LLM model 
 - API to be consumed from NodeJS application
 
 Based on the detail of assessment for the main program, I have an idea to make this application running with websocket and better UI/UX to show the scenario when user choose the LLM model, sent the question/query and got the answer from LLM model. Since, it's very limited to built, I chose to use HoloViz Panel library.
 
-Main program Scenarios:
+
+#### B. Main program Scenarios
+
 1. When the application running for the first time, they can choose Llama2 or Mistral within the select dropdown. Default will be Llama2.
 <img width="1280" alt="Screen Shot 2024-08-09 at 01 46 14" src="https://github.com/user-attachments/assets/1e6d3fa9-fcbf-44a0-80b2-27678c5d3137">
 <center><img width="438" alt="Screen Shot 2024-08-09 at 02 10 32" src="https://github.com/user-attachments/assets/34222451-0579-4ca4-9f14-472acc0e9e99"></center>
@@ -17,3 +20,7 @@ Main program Scenarios:
 
 4. After that, user can repeatedly choose again the LLM Model and sent the query/question based on selected model. There is a limitation if user keep changing the LLM Model, the conversation might be not really related continuously.
 
+
+#### C. API to be consumed from NodeJS application
+
+Detail of this API will be on [Installation Wiki - Point No 4](https://github.com/noormaulida/hyperhire-bclabs-python/wiki/Installation-Wiki#4-for-api-that-will-be-consumable-from-nodejs-app-it-will-active-on-httplocalhost5000apiv1llms-sample-to-use-api-on-this-postman-api-documentation-folder-python)
